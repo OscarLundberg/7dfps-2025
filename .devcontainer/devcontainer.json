@@ -1,0 +1,27 @@
+{
+  "image": "mcr.microsoft.com/devcontainers/universal:2",
+  "customizations": {
+    "vscode": {
+      "settings": {
+        "launch": {
+          "version": "0.2.0",
+          "configurations": [
+            {
+              "type": "node-terminal",
+              "request": "launch",
+              "name": "Scaffold project",
+              "command": "npx @oscarlundberg/gamedev"
+            }
+          ]
+        }
+      }
+    },
+    "codespaces": {
+      "repositories": {
+        "OscarLundberg/gamedev-workflow": {
+          "permissions": "write-all"
+        }
+      }
+    }
+  }
+}
